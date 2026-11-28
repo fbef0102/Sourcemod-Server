@@ -26,14 +26,15 @@
 	2. ```cfg/server_rates.cfg```
 		```php
 		// For 100 Tickrate, set these settings:
-		sm_cvar sv_minrate              "100000" 	// tickrate * 1000
-		sm_cvar sv_maxrate              "100000" 	// tickrate * 1000
-		sm_cvar sv_minupdaterate        "100"	 	// tickrate
-		sm_cvar sv_maxupdaterate        "100"		// tickrate
-		sm_cvar sv_mincmdrate           "100"		// tickrate
-		sm_cvar sv_maxcmdrate           "100"		// tickrate
-		sm_cvar net_splitpacket_maxrate "100000" 	// tickrate * 1000
-		sm_cvar fps_max                 "0"
+		sm_cvar sv_minupdaterate         "100"      // tickrate
+		sm_cvar sv_maxupdaterate         "100"      // tickrate
+		sm_cvar sv_mincmdrate            "100"      // tickrate
+		sm_cvar sv_maxcmdrate            "100"      // tickrate
+		sm_cvar sv_minrate               "100000"   // tickrate * 1000
+		sm_cvar sv_maxrate               "100000"   // tickrate * 1000
+		sm_cvar net_splitpacket_maxrate  "100000"   // tickrate * 1000
+		sm_cvar sv_clockcorrection_msecs "20"       // 1000 ÷ Tickrate x 2
+		sm_cvar fps_max                  "0"
 		```
 
 * **Step 4:** Change the Launch Parameters and start server
