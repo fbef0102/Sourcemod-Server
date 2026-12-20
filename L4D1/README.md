@@ -39,17 +39,17 @@
 
 * **Step 4:** Change the Launch Parameters and start server
 	* (Windows) Double click ```scrds.bat``` file, this file shoud be in the same folder where ```scrds.exe``` located at
+	* (Linux) Run ```server.sh``` file, this file shoud be in the same folder where ```srcds_run``` located at
 		```
-		start srcds.exe -console -game left4dead -tickrate 100 +log on +map l4d_vs_airport01_greenhouse +mp_gamemode "coop" +exec server +sv_lan 0 -maxplayers 31
+		chmod 777 server.sh
+		./server.sh
 		```
-	* (Linux) Use screen, a terminal multiplexer
-		```
-		./srcds_run -console -game left4dead -tickrate 100 +log on +map l4d_vs_airport01_greenhouse +mp_gamemode "coop" +exec server +sv_lan 0 -maxplayers 31
-		```
-	* Explain:
+	* Launch Parameters Explain:
+		* ```-strictportbind```: Forces the server to immediately shut down with an error if its assigned network port is already in use
+		* ```-noassert```: Disables engine assertion popups and debug checks, preventing the server from freezing or halting when a non-fatal code error occurs
 		* ```-tickrate 100```: Set 100 tickrate
 		* ```-maxplayers 31```: Set 31 Max. clients/players, how many real players + fake bots allowed in server
-		* ```+mp_gamemode "coop"```: Gamemode is coop (Available gamemode: coop, versus, survival)
+		* ```+mp_gamemode```: Gamemode (Available gamemode: coop, versus, survival)
 		* ```+exec server```: Execute ```cfg/server.cfg``` on server starup
 		* ```+map l4d_vs_airport01_greenhouse```: Default map on server starup
 
@@ -92,6 +92,9 @@
 
 	* **[cutlrbtreefix](https://github.com/fdxx/cutlrbtreefix/releases)** - Fixed server crash "CUtlRBTree overflow"
 		* **v0.3.2** by fdxx
+
+	* **[safeproxy](https://github.com/Mikusch/safeproxy/releases)** - Per-Client SendProp Value and Transmit Overrides
+		* **v1.2.0** by Afronanny, Mikusch
 
 * Extra File
 	* **[GeoLite2-City](https://www.maxmind.com/en/home)** - addons\sourcemod\configs\geoip\GeoLite2-City.mmdb
